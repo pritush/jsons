@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NP Finance Rules — Reference</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d27;
+      --border: #2a2d3a;
+      --accent: #6366f1;
+      --accent-soft: rgba(99, 102, 241, 0.12);
+      --text: #e2e4f0;
+      --muted: #8b8fa8;
+      --tag-bg: #252837;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ── Header ── */
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 1.5rem 2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .logo {
+      width: 36px;
+      height: 36px;
+      background: var(--accent);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+    }
+
+    header h1 { font-size: 1.1rem; font-weight: 600; letter-spacing: -0.01em; }
+    header p  { font-size: 0.8rem; color: var(--muted); margin-top: 0.1rem; }
+
+    .badge {
+      margin-left: auto;
+      font-size: 0.7rem;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(99, 102, 241, 0.3);
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-weight: 500;
+    }
+
+    /* ── Main ── */
+    main {
+      flex: 1;
+      max-width: 860px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 3rem 2rem 4rem;
+    }
+
+    .intro {
+      margin-bottom: 2.5rem;
+    }
+
+    .intro h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.25;
+      margin-bottom: 0.6rem;
+    }
+
+    .intro p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.6;
+      max-width: 520px;
+    }
+
+    /* ── Cards ── */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--accent-soft);
+      opacity: 0;
+      transition: opacity 0.15s;
+    }
+
+    .card:hover {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px var(--accent), 0 8px 24px rgba(99, 102, 241, 0.12);
+      transform: translateY(-2px);
+    }
+
+    .card:hover::before { opacity: 1; }
+
+    .card-icon {
+      font-size: 1.5rem;
+      line-height: 1;
+      position: relative;
+    }
+
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      position: relative;
+    }
+
+    .card-desc {
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.5;
+      position: relative;
+    }
+
+    .card-link {
+      margin-top: auto;
+      font-size: 0.75rem;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      position: relative;
+      padding-top: 0.5rem;
+    }
+
+    .card-link svg {
+      transition: transform 0.15s;
+    }
+
+    .card:hover .card-link svg { transform: translateX(3px); }
+
+    /* ── Meta info ── */
+    .meta {
+      margin-top: 2.5rem;
+      padding: 1.25rem 1.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .meta-item { display: flex; flex-direction: column; gap: 0.2rem; }
+    .meta-label { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+    .meta-value { font-size: 0.85rem; font-weight: 500; font-family: 'JetBrains Mono', 'Fira Code', monospace; }
+
+    /* ── Footer ── */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.25rem 2rem;
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">🇳🇵</div>
+    <div>
+      <h1>NP Finance Rules</h1>
+      <p>Transaction classification &amp; renewal detection</p>
+    </div>
+    <span class="badge">v1.1.0</span>
+  </header>
+
+  <main>
+    <div class="intro">
+      <h2>Rule &amp; Model Files</h2>
+      <p>Machine-readable JSON files used for Nepali transaction categorisation, Naive Bayes classification, and renewal/subscription detection.</p>
+    </div>
+
+    <div class="cards">
+
+      <a class="card" href="categories_np.json" target="_blank" rel="noopener">
+        <div class="card-icon">🏷️</div>
+        <div class="card-title">Categories</div>
+        <div class="card-desc">MOS remark mappings and merchant keyword rules that map raw SMS text to spending categories.</div>
+        <div class="card-link">
+          categories_np.json
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </a>
+
+      <a class="card" href="nb_model_np.json" target="_blank" rel="noopener">
+        <div class="card-icon">🤖</div>
+        <div class="card-title">NB Model</div>
+        <div class="card-desc">Multinomial Naive Bayes model weights, class targets, and confidence thresholds for auto-categorisation.</div>
+        <div class="card-link">
+          nb_model_np.json
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </a>
+
+      <a class="card" href="renewals_np.json" target="_blank" rel="noopener">
+        <div class="card-icon">🔄</div>
+        <div class="card-title">Renewals</div>
+        <div class="card-desc">Regex patterns for detecting credit card dues, ISP renewals, insurance premiums, subscriptions, and loan EMIs.</div>
+        <div class="card-link">
+          renewals_np.json
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </a>
+
+    </div>
+
+    <div class="meta">
+      <div class="meta-item">
+        <span class="meta-label">Schema Version</span>
+        <span class="meta-value">1.1.0</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Logic Version</span>
+        <span class="meta-value">2026.11.30.1</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Format</span>
+        <span class="meta-value">JSON</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Region</span>
+        <span class="meta-value">Nepal (NP)</span>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    NP Finance Rules — served via Cloudflare Pages
+  </footer>
+
+</body>
+</html>
