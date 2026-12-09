@@ -1,0 +1,383 @@
+{
+  "schema_version": "1.1.0",
+  "logic_version": "2026.11.30.1",
+  "mos_remark_map": {
+    "food drinks": "Food & Drinks",
+    "food and drinks": "Food & Drinks",
+    "dining": "Food & Drinks",
+    "khaja": "Food & Drinks",
+    "petrol fuel": "Fuel & Transport",
+    "fuel": "Fuel & Transport",
+    "transport": "Fuel & Transport",
+    "travel": "Flights & Travel",
+    "health": "Health & Medical",
+    "medical": "Health & Medical",
+    "housing": "Housing & Home",
+    "rent": "Housing & Home",
+    "bills and utilitie": "Utilities & Bills",
+    "bills and utilities": "Utilities & Bills",
+    "utilities": "Utilities & Bills",
+    "telecom": "Internet & Telecom",
+    "internet": "Internet & Telecom",
+    "entertainment": "Entertainment",
+    "beauty and fashion": "Shopping & Fashion",
+    "shopping": "Shopping & Fashion",
+    "groceries": "Groceries & Mart",
+    "grocery": "Groceries & Mart",
+    "education": "Education & Subscriptions",
+    "subscription": "Education & Subscriptions",
+    "insurance": "Insurance",
+    "loan": "Loan & EMI",
+    "emi": "Loan & EMI",
+    "investment": "Investments (NEPSE/IPO)",
+    "savings": "Savings & Goals",
+    "retirement": "Retirement Planning",
+    "farewell and welco": "Gifts & Events",
+    "gift": "Gifts & Events"
+  },
+  "sender_rules": [
+    {
+      "category": "Internet & Telecom",
+      "senders": [
+        "WORLDLINK", "WLINK", "VIANET", "SUBISU", "CLASSICTECH",
+        "DISHHOME", "NCELL", "NTC", "NT_ALERT", "NTC_ALERT", "CGNET",
+        "BROADLINK", "WEBSURFER", "ARROWNET", "TECHMINDS"
+      ]
+    },
+    {
+      "category": "Utilities & Bills",
+      "senders": ["NEA", "NEA_ALERT", "KUKL", "IRD", "DOTM"]
+    },
+    {
+      "category": "Flights & Travel",
+      "senders": ["BUDDHA", "BUDDHAAIR", "YETI", "YETIAIR", "SHREE", "SAURYA", "BUSSEWA"]
+    },
+    {
+      "category": "Shopping & Fashion",
+      "senders": ["DARAZ", "SASTODEAL", "MOSTO", "SMARTDOKO", "JEEVEE"]
+    },
+    {
+      "category": "Food & Drinks",
+      "senders": ["FOODMANDU", "BHOJMANDU", "BHOJDEALS", "HIMALAYANJAVA"]
+    },
+    {
+      "category": "Groceries & Mart",
+      "senders": ["BHATBHATENI", "BBSM", "BIGMART", "SALEWAYS", "SALESBERRY", "METROMART"]
+    },
+    {
+      "category": "Fuel & Transport",
+      "senders": ["PATHAO", "INDRIVE", "YANGO", "TOOTLE"]
+    },
+    {
+      "category": "Health & Medical",
+      "senders": ["NORVIC", "GRANDE", "MEDICITI", "HAMS", "VAYODHA", "TILGANGA"]
+    },
+    {
+      "category": "Investments (NEPSE/IPO)",
+      "senders": [
+        "MEROSHARE", "CDSC", "NEPSE", "TMS", "DGALERT", "DG_ALERT",
+        "DIGI_ALERT", "DIGIALERT", "BROKER", "NASA"
+      ]
+    },
+    {
+      "category": "Retirement Planning",
+      "senders": ["CIT", "CIT_ALERT", "CIT_NEPAL", "NLK", "KSK", "KSK_ALERT", "EPF", "EPF_ALERT", "SSF"]
+    }
+  ],
+  "keyword_rules": [
+    {
+      "category": "Salary & Bonus",
+      "keywords": [
+        "SALARY PAYMENT", "SALARY", "PAYROLL", "STIPEND", "DASHAIN ALLOWANCE",
+        "REMAINING BONUS", "ADVANCE BONUS", "BONUS", "LEAVE ENCASHMENT",
+        "LFA", "PENSION", "REMUNERATION", "MONTHLY PAY", "TA DA", "OVERTIME PAY"
+      ]
+    },
+    {
+      "category": "Reimbursement",
+      "keywords": [
+        "REIMB", "REMB", "REIMBURSEMENT", "REFUND OF INSURANCE", "REFUND",
+        "PMT FOR INSTAGRAM", "ADV FOR ", "EXPENSE CLAIM", "SETTLEMENT"
+      ]
+    },
+    {
+      "category": "Remittance",
+      "keywords": [
+        "AS:REMITTANCE", "REMITTANCE", "REMIT", "WESTERN UNION", "IME REMIT",
+        "PRABHU REMIT", "CITY EXPRESS", "HIMAL REMIT", "SAMSARA", "XPRESS MONEY",
+        "MONEYGRAM", "RIA MONEY", "WORLDREMIT", "MTCN"
+      ]
+    },
+    {
+      "category": "Cashback",
+      "keywords": [
+        "CASHBACK AMOUNT", "CASHBACK CREDITED", "CASHBACK RECEIVED"
+      ]
+    },
+    {
+      "category": "Retirement Planning",
+      "keywords": [
+        "CIT", "NAGARIK LAGANI", "NLK", "KSK", "SANCHAYA KOSH", "EPF",
+        "PROVIDENT FUND", "SSF", "SOCIAL SECURITY FUND", "RETIREMENT"
+      ]
+    },
+    {
+      "category": "Investments (NEPSE/IPO)",
+      "keywords": [
+        "DGALERT", "DIGI_ALERT", "TMS-BROKER", "TMS COLLATERAL", "TMS FUND",
+        "TMS", "EDIS", "WACC", "BROKER PAYMENT", "STOCK BROKER", "BROKER NO", "BROKER",
+        "NEPSE", "MEROSHARE", "MERO SHARE", "CDSC", "DEMAT", "BOID", "SCRIP",
+        "SHARE ALLOT", "IPO", "FPO", "ASBA CHARGE", "C-ASBA", "CASBA",
+        "RIGHT SHARE", "AUCTION SHARE", "MUTUAL FUND", "SIP", "COLLATERAL",
+        "NABIL CAPITAL", "NIBL ACE", "NIC ASIA CAPITAL", "GLOBAL IME CAPITAL",
+        "SIDDHARTHA CAPITAL", "CITIZENS CAPITAL", "KUMARI CAPITAL", "LAXMI CAPITAL",
+        "CAPITAL"
+      ]
+    },
+    {
+      "category": "Credit Card Payment",
+      "keywords": [
+        "CREDIT CARD PAYMENT", "CREDIT CARD BILL", "CARD PAYMENT",
+        "CC PAYMENT", "CARD OUTSTANDING", "CARD SETTLEMENT", "CREDITED INTO YOUR CARD"
+      ]
+    },
+    {
+      "category": "Loan & EMI",
+      "keywords": [
+        "SHORTFALL RECOVERY", "HOME LOAN DISBURSEMENT", "LOAN REPAYMENT",
+        "LOAN EMI", "EMI", "INSTALLMENT", "INSTALMENT", "AUTO LOAN", "PERSONAL LOAN",
+        "INTEREST RECOVERY", "LOAN RECOVERY", "PRINCIPAL", "OVERDRAFT"
+      ]
+    },
+    {
+      "category": "Insurance",
+      "keywords": [
+        "PRUDENTIAL INSURANCE", "NEPAL LIFE", "LIC NEPAL", "NATIONAL LIFE",
+        "CITIZEN LIFE", "METLIFE", "ASIAN LIFE", "SHIKHAR INSURANCE",
+        "SAGARMATHA", "SURYAJYOTI", "HIMALAYAN EVEREST", "NLG INSURANCE",
+        "NECO INSURANCE", "SIDDHARTHA PREMIER", "SANIMA RELIANCE", "IME LIFE",
+        "PRABHU MAHALAXMI", "IGI PRUDENTIAL", "RASTRIYA BEEMA",
+        "INSURANCE", "BEEMA", "BIMA", "PREMIUM"
+      ]
+    },
+    {
+      "category": "Internet & Telecom",
+      "keywords": [
+        "WORLDLINK", "WLINK", "NTC PREPAID", "NTC POSTPAID", "NEPAL TELECOM",
+        "NCELL PAYMENT", "NCELL", "NAMASTE", "VIANET", "SUBISU",
+        "CLASSICTECH", "CLASSIC TECH", "DISHHOME", "DISH HOME", "CGNET",
+        "BROADLINK", "WEBSURFER", "ARROWNET", "TECHMINDS", "NTFTTH", "FTTH",
+        "TOPUP", "TOP-UP", "RECHARGE", "DATA PACK", "VOICE PACK", "FIBER"
+      ]
+    },
+    {
+      "category": "Utilities & Bills",
+      "keywords": [
+        "ELECTRICITY PAYMENT", "NEA PAYMENT", "NEA", "BIJULI", "KHANE PANI",
+        "KHANEPANI", "KUKL", "WATER BILL", "GAS", "LPG", "NEPAL GAS", "SUGAM GAS",
+        "OM GAS", "MUNICIPALITY", "MAHANAGARPALIKA", "NAGARPALIKA",
+        "REVENUE", "IRD", "TAX PAYMENT", "TRAFFIC FINE", "ECHALLAN", "BLUEBOOK",
+        "DOTM", "PASSPORT", "LOKSEWA", "GARBAGE", "WASTE"
+      ]
+    },
+    {
+      "category": "Flights & Travel",
+      "keywords": [
+        "FLIGHT PAYMENT", "BUDDHA AIR", "YETI AIR", "SHREE AIRLINES",
+        "TARA AIR", "SAURYA AIR", "NEPAL AIRLINES", "HIMALAYA AIRLINES",
+        "SUMMIT AIR", "AIRLINES", "FLIGHT", "BUS SEWA", "BUSSEWA",
+        "CABLE CAR", "CHANDRAGIRI", "MANAKAMANA", "RESORT", "HOTEL BOOKING",
+        "LODGE", "HOMESTAY", "GUESTHOUSE"
+      ]
+    },
+    {
+      "category": "Fuel & Transport",
+      "keywords": [
+        "OIL STORE", "OIL PVT LTD", "OIL SUPPLIERS", "PETROL PUMP", "PETROL",
+        "DIESEL", "FUEL", "FILLING STATION", "PATHAO", "INDRIVE", "YANGO",
+        "TOOTLE", "TAXI", "RIDE", "AUTO ENTERPRISES", "GARAGE", "SERVICING",
+        "WORKSHOP", "TYRE", "PARKING", "TOLL", "SAJHA", "MAHAK", "MAHAKALI",
+        "BAGMA", "BAGMATI", "SHANT", "SHANTI", "HARISIDDHI", "MAHAGAURI"
+      ]
+    },
+    {
+      "category": "Food & Drinks",
+      "keywords": [
+        "KHAJA GHAR", "KHAJA", "MOMO", "BAKERY", "CAFE", "COFFEE", "TEA",
+        "CHIYA", "JUICE PASAL", "LAPHING", "DAHI BHANDAR", "HOSPITALITY",
+        "AWAL NEWARI", "NEWARI", "RESTAURANT", "BISTRO", "KITCHEN", "SEKUWA",
+        "THAKALI", "BIRYANI", "PIZZA", "PIZZAHUT", "PIZZA HUT", "BURGER", "KFC",
+        "DOMINOS", "ROADHOUSE", "FIRE AND ICE", "HIMALAYAN JAVA", "PUMPERNICKEL",
+        "OR2K", "LE SHERPA", "BASKIN", "CREAMBELL", "FOODMANDU", "BHOJMANDU",
+        "BHOJDEALS", "BHOJ", "DINING", "SWEETS", "MITHAI", "FAST FOOD",
+        "CLOUD KITCHEN", "TANDOORI", "CANTEEN", "HOTEL"
+      ]
+    },
+    {
+      "category": "Groceries & Mart",
+      "keywords": [
+        "MEGA MART", "MEGAMART", "BHATBHATENI", "BBSM-", "BBSM", "SAKHA MART",
+        "SALEWAYS", "SALESBERRY", "BIG MART", "BIGMART", "KK MART", "KKMART",
+        "KIRANA", "MINIMART", "MART", "SUPERMARKET", "TARKARI", "VEGETABLE",
+        "FALFUL", "DAIRY", "CHICKEN STORE", "MEAT SHOP", "FRESH HOUSE",
+        "COLD STORE", "PROVISION", "GROCERY"
+      ]
+    },
+    {
+      "category": "Health & Medical",
+      "keywords": [
+        "MEDICAL HALL", "MEDICAL", "CLINIC", "POLYCLINIC", "HOSPITAL",
+        "PHARMACY", "MEDICO", "PHARMA", "CHEMIST", "DIAGNOSTIC", "PATHOLOGY",
+        "LAB", "DENTAL", "OPTICAL", "EYE CARE", "TILGANGA", "NORVIC", "GRANDE",
+        "MEDICITI", "HAMS", "VAYODHA", "PATAN HOSPITAL", "BIR HOSPITAL",
+        "TEACHING HOSPITAL", "TUTH", "KIST", "B&B HOSPITAL", "BHAJURATNA"
+      ]
+    },
+    {
+      "category": "Shopping & Fashion",
+      "keywords": [
+        "DARAZ", "DRZ", "SASTODEAL", "HAMROBAZAR", "ALIEXPRESS", "GYAPU",
+        "SMARTDOKO", "JEEVEE", "UFO CLOTHING", "CLOTHING", "APPAREL",
+        "BOUTIQUE", "FASHION", "FOOTWEAR", "SHOES", "GOLDSTAR", "CALIBER",
+        "BATA", "CERAMICS", "PRODUCT PAYMENT", "OLIZ", "EVOSTORE",
+        "ELECTRONICS", "FURNITURE", "HARDWARE", "STORE", "TRADERS", "EMPORIUM"
+      ]
+    },
+    {
+      "category": "Entertainment",
+      "keywords": [
+        "MOVIE PAYMENT", "CINEPLEX", "QFX", "INI CINEMA", "BIG MOVIES",
+        "FCUBE", "ONE CINEMAS", "CINEMA", "TICKET", "HAIR DRESSER", "SALON",
+        "SPA", "SWIM", "FUTSAL", "GYM", "FITNESS", "NETFLIX", "SPOTIFY",
+        "YOUTUBE", "GAMING", "PUBG", "STEAM"
+      ]
+    },
+    {
+      "category": "Education & Subscriptions",
+      "keywords": [
+        "COURSRA", "COURSERA", "UDEMY", "EDX", "DUOLINGO", "SPACESHIP.COM",
+        "SPACESHIP", "NAMECHEAP", "GODADDY", "OPENAI", "CHATGPT", "CLAUDE",
+        "GITHUB", "GOOGLE ONE", "ICLOUD", "APPLE.COM", "CANVA", "ADOBE",
+        "SUBSCRIPTION", "TUITION", "COLLEGE", "SCHOOL", "UNIVERSITY", "EXAM FEE",
+        "IELTS", "PTE", "TOEFL", "STATIONERY", "BOOK STORE"
+      ]
+    },
+    {
+      "category": "Housing & Home",
+      "keywords": [
+        "HOUSE RENT", "ROOM RENT", "FLAT RENT", "RENT", "GHARBHADA",
+        "MAINTENANCE", "APARTMENT", "HOUSING", "PLUMBING", "INTERIOR",
+        "ASIAN PAINTS", "BERGER PAINTS"
+      ]
+    },
+    {
+      "category": "Gifts & Events",
+      "keywords": [
+        "GIFTMANDU", "ARCHIES", "GIFT", "DAKSHINA", "SAGUN", "DONATION",
+        "CHARITY", "FAREWELL", "WELCOME", "BIRTHDAY", "WEDDING", "FLOWER",
+        "FLORIST", "BOUQUET"
+      ]
+    },
+    {
+      "category": "Savings & Goals",
+      "keywords": [
+        "SMART DEPOSIT", "FIXED DEPOSIT", "RECURRING DEPOSIT",
+        "FOR FUNDING A/C", "CLOSURE PROCEEDS", "GOAL SAVING", "SAVING"
+      ]
+    },
+    {
+      "category": "ATM & Cash",
+      "keywords": [
+        "FROM:ATM/", "ATM/", "ATM WITHDRAWAL", "ATM WDL", "CASH WITHDRAWAL",
+        "WITHDRAWL BY", "WITHDRAWAL BY", "WCR", "TELLER", "CHEQUE"
+      ]
+    },
+    {
+      "category": "Fund Transfer",
+      "keywords": [
+        "IBFT", "CONNECTIPS", "IPS TRANSFER", "RTGS", "FONEPAY DIRECT",
+        "WALLET LOAD", "LOAD FUND", "BANK TRANSFER", "FUND TRANSFER", "TRFB"
+      ]
+    },
+    {
+      "category": "QR Payment",
+      "keywords": [
+        "FPQR", "NEPALPAYQR", "NEPALPAY QR", "FONEPAY QR", "SMARTQR", "QR PAYMENT", "QR"
+      ]
+    }
+  ],
+  "parser_patterns": {
+    "security_noise": [
+      "\\b(OTP|ONE[\\s-]?TIME\\s+PASSWORD|CONFIRMATION\\s+CODE|PURCHASE\\s+CODE|VERIFICATION\\s+CODE|LOGIN\\s+CODE|SECURITY\\s+CODE|CVV|MPIN|TPIN|PIN\\s+(?:IS|HAS\\s+BEEN\\s+UPDATED)|PASSWORD\\s+AND\\s+TRANSACTION\\s+PIN|DO\\s+NOT\\s+SHARE|VALID\\s+FOR\\s+\\d+\\s+MIN)\\b"
+    ],
+    "promo_and_greeting_noise": [
+      "\\b(HAPPY\\s+BIRTHDAY|WEEKEND\\s+SHOPPING|ENJOY\\s+\\d+%|SWIPE\\s*&\\s*WIN|STAND\\s+A\\s+CHANCE\\s+TO\\s+WIN|T&CS?\\s+APPLY|PROMOCODE|PROMO\\s+CODE|SPECIAL\\s+OFFER|LIMITED\\s+OFFER|DISCOUNT\\s+UP\\s*TO|GET\\s+UP\\s*TO|WIN\\s+UP\\s*TO|CONGRATULATIONS|APPLY\\s+NOW|PRE[\\s-]?APPROVED)\\b"
+    ],
+    "cashback_promo_noise": [
+      "\\b(?:GET|EARN|WIN|ENJOY|AVAIL|UNLOCK|GRAB|CLAIM)\\b.{0,35}\\b(?:CASHBACK|CASH\\s+BACK|DISCOUNT|REWARD|VOUCHER|COUPON|BONUS)\\b|\\b(?:CASHBACK|CASH\\s+BACK)\\s+(?:OFFER|UP\\s*TO|UPTO|OF\\s+UP\\s*TO|ON\\s+YOUR\\s+NEXT|ON\\s+EVERY|THIS\\s+WEEKEND)\\b|\\b(?:UP\\s*TO|UPTO)\\s+(?:\\d+%|(?:RS\\.?|NPR|NRS)\\s*\\d+)\\s*(?:CASHBACK|CASH\\s+BACK|OFF|DISCOUNT)\\b|\\b(?:VOUCHER|COUPON|PROMO\\s*CODE|VALID\\s+TILL|USE\\s+CODE)\\b"
+    ],
+    "account_status_noise": [
+      "\\b(HAS\\s+BEEN\\s+LINKED\\s+SUCCESSFULLY|CONGRATS\\s+ON\\s+COMPLETING\\s+SIGNUP|USER\\s+STATUS\\s+WAS\\s+UPDATED|GOAL-BASED\\s+SAVING\\s+PLAN|YOUR\\s+RECENT\\s+\\d+\\s+TRANSACTION)\\b"
+    ],
+    "phishing_urls": ["\\b(BIT\\.LY|TINYURL)\\b"],
+    "phishing_urgency": ["\\b(ACCOUNT\\s+BLOCKED|ACCOUNT\\s+SUSPENDED|SUSPENDED|KYC\\s+EXPIRED)\\b"],
+    "service_topup_credit": [
+      "\\b(?:SERVICE\\s*(?:NO\\.?|NUMBER|NUM)|MOBILE\\s*(?:NO\\.?|NUMBER)|PREPAID\\s*(?:NO\\.?|NUMBER)|POSTPAID\\s*(?:NO\\.?|NUMBER)|TELEPHONE\\s*(?:NO\\.?|NUMBER)|TOP[\\s-]?UP|RECHARGE)\\b.{0,60}\\bCREDIT(?:ED)?\\b|\\bCREDIT(?:ED)?\\b.{0,40}\\b(?:SERVICE\\s*(?:NO\\.?|NUMBER|NUM)|PREPAID|RECHARGE|TOP[\\s-]?UP)\\b"
+    ],
+    "debit_direction": [
+      "\\b(DEBIT(?:ED)?|DR\\.?|WITHDRAW(?:N|AL)?|PURCHASE(?:D)?|PAID|PAYMENT\\s+(?:OF|TO|SUCCESSFUL)|DEDUCT(?:ED)?|CHARGED|SPENT|SENT\\s+TO|TRANSFERRED\\s+TO|TRF\\s+TO)(?!\\s+CARD)\\b"
+    ],
+    "credit_direction": [
+      "\\b(CREDIT(?:ED)?|CR\\.?|DEPOSIT(?:ED)?|RECEIVED|CASHBACK\\s+(?:AMOUNT|CREDITED|RECEIVED)|SALARY|ALLOWANCE|REMITT(?:ED|ANCE)|REIMBURSEMENT|REFUND(?:ED)?|DISBURSED|LOADED)(?!\\s+CARD)\\b"
+    ],
+    "settled_movement": [
+      "\\b(DEBIT(?:ED)?|CREDIT(?:ED)?|WITHDRAW(?:N|AL)?|DEPOSIT(?:ED)?|PURCHASE(?:D)?\\s+(?:OF|AT)|PAID\\s+(?:TO|FOR|NPR|NRS|RS)|PAYMENT\\s+(?:OF|TO|SUCCESSFUL)|YOU\\s+HAVE\\s+PAID|DEDUCT(?:ED)?|CHARGED|TRANSFERRED|TRF\\s+TO|TRF\\s+FROM|RECEIVED\\s+(?:FROM|NPR|NRS|RS)|LOADED\\s+(?:TO|INTO|FROM|NPR|NRS|RS)|REFUND(?:ED)?|DISBURSED|SENT\\s+TO|DR\\.?|CR\\.?)\\b"
+    ],
+    "account_debited": [
+      "\\b(?:A/C|AC|ACCOUNT|CARD|WALLET)\\b.{0,40}\\b(?:IS|HAS\\s+BEEN|WAS)?\\s*(?:DEBITED|CHARGED|DEDUCTED)\\b|\\b(?:DEBITED|WITHDRAWN|PAID|PURCHASED)\\b"
+    ],
+    "account_credited": [
+      "\\b(?:A/C|AC|ACCOUNT|WALLET)\\b.{0,40}\\b(?:IS|HAS\\s+BEEN|WAS)?\\s*(?:CREDITED|DEPOSITED|LOADED)\\b|\\b(?:CREDITED\\s+(?:WITH|BY|TO)|RECEIVED\\s+(?:FROM|NPR|NRS|RS)|CASHBACK\\s+AMOUNT|SALARY\\s+PAYMENT)\\b"
+    ],
+    "retirement_senders": ["\\b(CIT_ALERT|CIT_NEPAL|CIT|NLK)\\b", "\\b(KSK_ALERT|KSK|EPF_ALERT|EPF|SSF)\\b"],
+    "retirement_keywords": [
+      "\\b(CIT|KSK|NAGARIK\\s+LAGANI|SANCHAYA\\s+KOSH|EPF|SSF|RETIREMENT\\s+CONTRIBUTION)\\b"
+    ],
+    "investment_senders": [
+      "\\b(DGALERT|DG_ALERT|DIGI_ALERT|DIGIALERT|MEROSHARE|CDSC|NEPSE|TMS|BROKER)\\b"
+    ],
+    "investment_keywords": [
+      "\\b(DGALERT|DIGI_ALERT|TMS-BROKER|TMS\\s+COLLATERAL|TMS\\s+FUND|TMS|EDIS|BROKER\\s+PAYMENT|STOCK\\s+BROKER|BROKER\\s+NO|SHARE\\s+ALLOT|ASBA|C-ASBA|CASBA|IPO|FPO|RIGHT\\s+SHARE|AUCTION\\s+SHARE|MUTUAL\\s+FUND|SIP|NEPSE|DEMAT|BOID|SMART\\s+DEPOSIT|GOAL\\s+FUNDING)\\b"
+    ],
+    "credit_card_repayment": [
+      "\\b(CREDIT\\s+CARD\\s+PAYMENT|CARD\\s+PAYMENT\\s+OF|AUTO[\\s-]?DEBIT.{0,25}486266|CREDITED\\s+INTO\\s+YOUR\\s+CARD)\\b"
+    ],
+    "internal_transfer": [
+      "\\b(OWN\\s+ACCOUNT|SELF\\s+TRANSFER|INTERNAL\\s+TRANSFER)\\b"
+    ],
+    "rail_fallback_categories": [
+      "QR Payment",
+      "Fund Transfer",
+      "Credit Card Payment",
+      "Peer Transfer"
+    ],
+    "refineable_categories": [
+      "Uncategorized",
+      "QR Payment",
+      "Peer Transfer",
+      "Fund Transfer",
+      "Shopping & Fashion",
+      "Entertainment"
+    ],
+    "subscription_providers": [
+      "NETFLIX", "SPOTIFY", "YOUTUBE PREMIUM", "ICLOUD", "GOOGLE ONE",
+      "APPLE ONE", "CHATGPT", "OPENAI", "CANVA", "ADOBE", "MICROSOFT 365",
+      "PRIME VIDEO", "SPACESHIP", "WORLDLINK", "VIANET", "SUBISU",
+      "DISHHOME", "NCELL", "NTC", "NEA"
+    ],
+    "keep_upper_tokens": [
+      "ATM", "IPO", "FPO", "NEPSE", "CIT", "KSK", "EPF", "NLK", "NTC",
+      "NEA", "KUKL", "TMS", "QR", "IBFT", "EMI", "PVT", "LTD", "KFC", "SSF"
+    ]
+  }
+}
